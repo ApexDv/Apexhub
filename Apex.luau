@@ -272,10 +272,15 @@ end
 
 local function getTarget()
     if not Settings.Enabled then return nil, nil end
+    
     local center = Vector2.new(Camera.ViewportSize.X / 2, Camera.ViewportSize.Y / 2)
     local closestPlr = nil
     local closestPart = nil
-    local shortestDist = Settings.FOVRadius
+    
+    
+    local maxDistance = Settings.ShowFOV and Settings.FOVRadius or 5000 
+    local shortestDist = maxDistance
+
     for _, plr in ipairs(Players:GetPlayers()) do
         if isValidTarget(plr) then
             local part = plr.Character:FindFirstChild(Settings.TargetPart) or plr.Character:FindFirstChild("HumanoidRootPart")

@@ -11,7 +11,7 @@ local SaveManager = loadstring(game:HttpGet(repo .. "addons/SaveManager.lua"))()
 local SCRIPT_VERSION = "1.0.8"
 
 local Window = Library:CreateWindow({
-    Title = "Rendex",
+    Title = "Apex Hub",
     Footer = "Jailbreak | " .. SCRIPT_VERSION,
     Icon = 95816097006870,
     ToggleKeybind = Enum.KeyCode.RightControl,
